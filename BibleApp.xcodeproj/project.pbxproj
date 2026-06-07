@@ -6,14 +6,79 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		04BDC5792FD52F45007ACE19 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 04BDC5782FD52F45007ACE19 /* WidgetKit.framework */; };
+		04BDC57B2FD52F45007ACE19 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 04BDC57A2FD52F45007ACE19 /* SwiftUI.framework */; };
+		04BDC5882FD52F46007ACE19 /* BibleWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 04BDC5762FD52F45007ACE19 /* BibleWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		04BDC58F2FD52F64007ACE19 /* bible_vi.json in Resources */ = {isa = PBXBuildFile; fileRef = 04BDC58E2FD52F64007ACE19 /* bible_vi.json */; };
+		04BDC5902FD52F64007ACE19 /* bible_vi.json in Resources */ = {isa = PBXBuildFile; fileRef = 04BDC58E2FD52F64007ACE19 /* bible_vi.json */; };
+		04BDC5922FD52F9E007ACE19 /* BibleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BDC5912FD52F92007ACE19 /* BibleData.swift */; };
+		04BDC5932FD5320A007ACE19 /* BibleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BDC5912FD52F92007ACE19 /* BibleData.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		04BDC5862FD52F46007ACE19 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04BDC55C2FD52EFC007ACE19 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 04BDC5752FD52F45007ACE19;
+			remoteInfo = BibleWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		04BDC58D2FD52F46007ACE19 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				04BDC5882FD52F46007ACE19 /* BibleWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		04BDC5642FD52EFC007ACE19 /* BibleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BibleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		04BDC5762FD52F45007ACE19 /* BibleWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BibleWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		04BDC5782FD52F45007ACE19 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		04BDC57A2FD52F45007ACE19 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		04BDC58E2FD52F64007ACE19 /* bible_vi.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bible_vi.json; sourceTree = "<group>"; };
+		04BDC5912FD52F92007ACE19 /* BibleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibleData.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		04BDC5892FD52F46007ACE19 /* Exceptions for "BibleWidget" folder in "BibleWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 04BDC5752FD52F45007ACE19 /* BibleWidgetExtension */;
+		};
+		04BDC5A82FD540E8007ACE19 /* Exceptions for "BibleWidget" folder in "BibleApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Mood.swift,
+			);
+			target = 04BDC5632FD52EFC007ACE19 /* BibleApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		04BDC5662FD52EFC007ACE19 /* BibleApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = BibleApp;
+			sourceTree = "<group>";
+		};
+		04BDC57C2FD52F45007ACE19 /* BibleWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				04BDC5A82FD540E8007ACE19 /* Exceptions for "BibleWidget" folder in "BibleApp" target */,
+				04BDC5892FD52F46007ACE19 /* Exceptions for "BibleWidget" folder in "BibleWidgetExtension" target */,
+			);
+			path = BibleWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +91,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		04BDC5732FD52F45007ACE19 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04BDC57B2FD52F45007ACE19 /* SwiftUI.framework in Frameworks */,
+				04BDC5792FD52F45007ACE19 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +107,8 @@
 			isa = PBXGroup;
 			children = (
 				04BDC5662FD52EFC007ACE19 /* BibleApp */,
+				04BDC57C2FD52F45007ACE19 /* BibleWidget */,
+				04BDC5772FD52F45007ACE19 /* Frameworks */,
 				04BDC5652FD52EFC007ACE19 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +117,20 @@
 			isa = PBXGroup;
 			children = (
 				04BDC5642FD52EFC007ACE19 /* BibleApp.app */,
+				04BDC5762FD52F45007ACE19 /* BibleWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		04BDC5772FD52F45007ACE19 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				04BDC58E2FD52F64007ACE19 /* bible_vi.json */,
+				04BDC5912FD52F92007ACE19 /* BibleData.swift */,
+				04BDC5782FD52F45007ACE19 /* WidgetKit.framework */,
+				04BDC57A2FD52F45007ACE19 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +143,12 @@
 				04BDC5602FD52EFC007ACE19 /* Sources */,
 				04BDC5612FD52EFC007ACE19 /* Frameworks */,
 				04BDC5622FD52EFC007ACE19 /* Resources */,
+				04BDC58D2FD52F46007ACE19 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				04BDC5872FD52F46007ACE19 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				04BDC5662FD52EFC007ACE19 /* BibleApp */,
@@ -69,6 +159,28 @@
 			productName = BibleApp;
 			productReference = 04BDC5642FD52EFC007ACE19 /* BibleApp.app */;
 			productType = "com.apple.product-type.application";
+		};
+		04BDC5752FD52F45007ACE19 /* BibleWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04BDC58A2FD52F46007ACE19 /* Build configuration list for PBXNativeTarget "BibleWidgetExtension" */;
+			buildPhases = (
+				04BDC5722FD52F45007ACE19 /* Sources */,
+				04BDC5732FD52F45007ACE19 /* Frameworks */,
+				04BDC5742FD52F45007ACE19 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				04BDC57C2FD52F45007ACE19 /* BibleWidget */,
+			);
+			name = BibleWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = BibleWidgetExtension;
+			productReference = 04BDC5762FD52F45007ACE19 /* BibleWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +193,9 @@
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
 					04BDC5632FD52EFC007ACE19 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					04BDC5752FD52F45007ACE19 = {
 						CreatedOnToolsVersion = 26.5;
 					};
 				};
@@ -100,6 +215,7 @@
 			projectRoot = "";
 			targets = (
 				04BDC5632FD52EFC007ACE19 /* BibleApp */,
+				04BDC5752FD52F45007ACE19 /* BibleWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -109,6 +225,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04BDC5902FD52F64007ACE19 /* bible_vi.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BDC5742FD52F45007ACE19 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04BDC58F2FD52F64007ACE19 /* bible_vi.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,10 +244,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04BDC5932FD5320A007ACE19 /* BibleData.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BDC5722FD52F45007ACE19 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04BDC5922FD52F9E007ACE19 /* BibleData.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		04BDC5872FD52F46007ACE19 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 04BDC5752FD52F45007ACE19 /* BibleWidgetExtension */;
+			targetProxy = 04BDC5862FD52F46007ACE19 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		04BDC56D2FD52EFE007ACE19 /* Debug */ = {
@@ -303,6 +445,66 @@
 			};
 			name = Release;
 		};
+		04BDC58B2FD52F46007ACE19 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BibleWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BibleWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hungdev.bibleapp.BibleApp.BibleWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		04BDC58C2FD52F46007ACE19 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BibleWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BibleWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hungdev.bibleapp.BibleApp.BibleWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -320,6 +522,15 @@
 			buildConfigurations = (
 				04BDC5702FD52EFE007ACE19 /* Debug */,
 				04BDC5712FD52EFE007ACE19 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04BDC58A2FD52F46007ACE19 /* Build configuration list for PBXNativeTarget "BibleWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04BDC58B2FD52F46007ACE19 /* Debug */,
+				04BDC58C2FD52F46007ACE19 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

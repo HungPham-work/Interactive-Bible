@@ -1,17 +1,16 @@
-//
-//  BibleAppApp.swift
-//  BibleApp
-//
-//  Created by mac on 7/6/26.
-//
-
 import SwiftUI
 
 @main
 struct BibleAppApp: App {
+    init() {
+        _ = BibleLoader.shared
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()
         }
+        .windowStyle(.hiddenTitleBar)
+        .defaultSize(width: 900, height: 700)
     }
 }
