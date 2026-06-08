@@ -53,14 +53,19 @@
 		04BDC5892FD52F46007ACE19 /* Exceptions for "BibleWidget" folder in "BibleWidgetExtension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				BibleScene.swift,
 				Info.plist,
+				SceneDirector.swift,
 			);
 			target = 04BDC5752FD52F45007ACE19 /* BibleWidgetExtension */;
 		};
 		04BDC5A82FD540E8007ACE19 /* Exceptions for "BibleWidget" folder in "BibleApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				BibleScene.swift,
 				Mood.swift,
+				SceneDescriptor.swift,
+				SceneDirector.swift,
 			);
 			target = 04BDC5632FD52EFC007ACE19 /* BibleApp */;
 		};
